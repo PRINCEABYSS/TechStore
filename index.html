@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>TechStore - Интернет-магазин техники</title>
+		<link rel="stylesheet" href="styles.css" />
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+		/>
+	</head>
+	<body>
+		<header>
+			<div class="container">
+				<div class="header-top">
+					<div class="logo">
+						<i class="fas fa-mobile-alt"></i>
+						<span>TechStore</span>
+					</div>
+
+					<div class="nav-container">
+						<ul class="nav-links">
+							<li>
+								<a href="#" data-nav="all" class="active"
+									><i class="fas fa-home"></i> Главная</a
+								>
+							</li>
+							<li>
+								<a href="#" data-nav="Smartphones"
+									><i class="fas fa-mobile-alt"></i> Смартфоны</a
+								>
+							</li>
+							<li>
+								<a href="#" data-nav="Laptops"
+									><i class="fas fa-laptop"></i> Ноутбуки</a
+								>
+							</li>
+							<li>
+								<a href="#" data-nav="Headphones"
+									><i class="fas fa-headphones"></i> Наушники</a
+								>
+							</li>
+							<li>
+								<a href="#" data-nav="Tablets"
+									><i class="fas fa-tablet-alt"></i> Планшеты</a
+								>
+							</li>
+							<li>
+								<a href="#" data-nav="Smart Watches"
+									><i class="fas fa-clock"></i> Часы</a
+								>
+							</li>
+							<li>
+								<a href="#" data-nav="TVs"
+									><i class="fas fa-tv"></i> Телевизоры</a
+								>
+							</li>
+							<li>
+								<a href="#" data-nav="Smart Home"
+									><i class="fas fa-home"></i> Умный дом</a
+								>
+							</li>
+							<li>
+								<a href="#" data-nav="Gaming"
+									><i class="fas fa-gamepad"></i> Гейминг</a
+								>
+							</li>
+						</ul>
+					</div>
+
+					<div class="header-actions">
+						<div class="header-action profile-action">
+							<i class="fas fa-user"></i>
+							<span>Профиль</span>
+						</div>
+
+						<div class="header-action fav-action" id="fav-action">
+							<i class="fas fa-heart"></i>
+							<span>Избранное</span>
+							<div class="fav-count" id="fav-count">0</div>
+						</div>
+
+						<div class="header-action cart-action" id="cart-action">
+							<i class="fas fa-shopping-cart"></i>
+							<span>Корзина</span>
+							<div class="cart-count" id="cart-count">0</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</header>
+
+		<main class="container">
+			<section class="product-detail" id="product-detail">
+				<div class="product-container">
+					<div class="product-images">
+						<div class="main-image">
+							<img
+								src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnXJd8t3Y5Kz4djRI2yakIpzAdArSOiIJp4A&s"
+								alt="Realme C33"
+								id="main-product-image"
+								onerror="this.src='img/placeholder.png'"
+							/>
+						</div>
+						<div class="thumbnail-container" id="thumbnail-container">
+
+						</div>
+					</div>
+
+					<div class="product-info">
+						<div class="product-category" id="product-category">Смартфоны</div>
+						<h1 class="product-title" id="product-title">Realme C33</h1>
+						<div class="product-price" id="product-price">Rp 1,599,000</div>
+
+						<div class="product-description" id="product-description">
+							Стильный бюджетный смартфон с мощной батареей.
+						</div>
+
+						<div class="color-options" id="color-options">
+							<div class="color-card active" data-color="Night Sea">
+								<div class="color-dot" style="background: #2e3441"></div>
+								<p>Night Sea</p>
+							</div>
+							<div class="color-card" data-color="Aqua Blue">
+								<div class="color-dot" style="background: #a9f9ff"></div>
+								<p>Aqua Blue</p>
+							</div>
+						</div>
+
+						<div class="product-features" id="product-features">
+							<h3 class="xaract">Основные характеристики:</h3>
+							<ul class="feature-list" id="feature-list">
+								<li><i class="fas fa-check"></i> 6.5-дюймовый дисплей HD+</li>
+								<li><i class="fas fa-check"></i> Процессор Octa-core</li>
+							</ul>
+						</div>
+
+						<div class="product-actions">
+							<div class="quantity-selector">
+								<button class="quantity-btn" id="decrease-qty">-</button>
+								<input
+									type="text"
+									class="quantity-input"
+									value="1"
+									id="product-qty"
+								/>
+								<button class="quantity-btn" id="increase-qty">+</button>
+							</div>
+
+							<button class="btn btn-primary" id="add-to-cart">
+								<i class="fas fa-shopping-cart"></i> Добавить в корзину
+							</button>
+
+							<button class="btn btn-outline" id="add-to-fav">
+								<i class="far fa-heart"></i> В избранное
+							</button>
+						</div>
+
+						<div class="product-meta">
+							<div class="meta-item">
+								<i class="fas fa-truck"></i><span>Бесплатная доставка</span>
+							</div>
+							<div class="meta-item">
+								<i class="fas fa-shield-alt"></i><span>Гарантия 1 год</span>
+							</div>
+							<div class="meta-item">
+								<i class="fas fa-undo-alt"></i><span>Возврат 14 дней</span>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="categories">
+				<h2 class="section-title">Категории товаров</h2>
+				<div class="category-grid" id="category-grid">
+
+				</div>
+			</section>
+		</main>
+
+
+		<div id="cart-modal" class="modal">
+			<div class="modal-content">
+				<button class="modal-close" id="close-cart">&times;</button>
+				<h2>Корзина</h2>
+				<div id="cart-items"></div>
+				<div class="cart-summary">
+					<div class="total-price">
+						Итого: <span id="cart-total">Rp 0</span>
+					</div>
+					<div class="cart-actions">
+						<button id="clear-cart" class="btn btn-outline">Очистить</button>
+						<button id="checkout" class="btn btn-primary">
+							Оформить заказ
+						</button>
+					</div>
+				</div>
+			</div>
+		</div>
+
+	
+		<div id="favorites-modal" class="modal">
+			<div class="modal-content">
+				<button class="modal-close" id="close-favorites">&times;</button>
+				<h2><i class="fas fa-heart" style="color: #ff6700"></i> Избранное</h2>
+				<div id="favorites-items">
+
+				</div>
+				<div class="favorites-summary">
+					<div class="total-favorites">
+						Всего товаров: <span id="favorites-total">0</span>
+					</div>
+					<div class="favorites-actions">
+						<button id="clear-favorites" class="btn btn-outline">
+							Очистить избранное
+						</button>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<footer>
+			<div class="container">
+				<div class="footer-content">
+					<div class="footer-column">
+						<h3>Магазин</h3>
+						<ul class="footer-links">
+							<li><a href="#">О нас</a></li>
+							<li><a href="#">Контакты</a></li>
+							<li><a href="#">Вакансии</a></li>
+							<li><a href="#">Партнерская программа</a></li>
+						</ul>
+					</div>
+
+					<div class="footer-column">
+						<h3>Помощь</h3>
+						<ul class="footer-links">
+							<li><a href="#">Доставка и оплата</a></li>
+							<li><a href="#">Возврат товара</a></li>
+							<li><a href="#">Гарантия</a></li>
+							<li><a href="#">Частые вопросы</a></li>
+						</ul>
+					</div>
+
+					<div class="footer-column">
+						<h3>Категории</h3>
+						<ul class="footer-links">
+							<li><a href="#" data-nav="Smartphones">Смартфоны</a></li>
+							<li><a href="#" data-nav="Laptops">Ноутбуки</a></li>
+							<li><a href="#" data-nav="Headphones">Наушники</a></li>
+							<li><a href="#" data-nav="Tablets">Планшеты</a></li>
+						</ul>
+					</div>
+
+					<div class="footer-column">
+						<h3>Контакты</h3>
+						<ul class="footer-links">
+							<li><i class="fas fa-phone"></i> + (996)552-236-611</li>
+							<li><i class="fas fa-envelope"></i> info@techstore.ru</li>
+							<li>
+								<i class="fas fa-map-marker-alt"></i> Кыргызстан, ул. Тыналиева,
+								15
+							</li>
+						</ul>
+
+						<div class="social-links">
+							<a href="#"><i class="fab fa-vk"></i></a>
+							<a href="#"><i class="fab fa-telegram"></i></a>
+							<a href="#"><i class="fab fa-youtube"></i></a>
+							<a href="#"><i class="fab fa-instagram"></i></a>
+						</div>
+					</div>
+				</div>
+
+				<div class="footer-bottom">
+					<p>&copy; 2025 TechStore. Все права защищены.</p>
+				</div>
+			</div>
+		</footer>
+
+		<script src="script.js"></script>
+		<script src="backend.js"></script>
+	</body>
+</html>
